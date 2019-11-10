@@ -12,9 +12,8 @@ I selected(marked) an arrow and copied it. I selected this arrow: ↓
 
 Here is the code that I added to the child theme functions.php file:
 
-```
+```php
 // Nav drop down arrow.
-php
 add_filter( 'walker_nav_menu_start_el', function( $item_output, $item ) {
     return str_replace( '⌵', '↓', $item_output );
 }, 20, 2 );
@@ -34,10 +33,11 @@ But it is too big for the menu.
 
 I can add CSS to make it smaller:
 
-`
+```css
 /* --- Adjust the nav drop down arrow. --- */
 .gridd-menu-item-wrapper.has-arrow > button {
   font-size: 0.5em;	
-}`
+}
+```
 
 ![Screen Shot 2019-11-10 at 12 54 02](https://user-images.githubusercontent.com/5323259/68548291-40d8bb00-03b9-11ea-9406-016420854484.png)
