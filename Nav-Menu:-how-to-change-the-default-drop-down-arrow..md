@@ -1,5 +1,5 @@
 To change the default drop down arrow from ⌵ to another arrow. 
-One would first need to figure out which unicode arrow to add. I made a search and found this page: https://en.wikipedia.org/wiki/Arrows_%28Unicode_block%29 and https://unicode-table.com/en/sets/arrows-symbols/
+One would first need to figure out which unicode arrow to add. I made a search and used these pages: https://en.wikipedia.org/wiki/Arrows_%28Unicode_block%29 and https://unicode-table.com/en/sets/arrows-symbols/
 
 Here I selected(marked) an arrow and copied it. Here is an arrow I copied: ↓	
 
