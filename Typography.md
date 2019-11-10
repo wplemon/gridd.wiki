@@ -12,7 +12,7 @@ By default custom font-families are disabled. To enable them you can check the "
 
 The Gridd theme uses a fluid-typography system. That means that you can make your font-sizes adjust to the visitor's device. There are 3 global controls that allow you to control font-sizes for your website:
 
-![Screenshot of font-size controls](https://user-images.githubusercontent.com/588688/68543022-ae391b80-03ba-11ea-9f50-eb8cd1a3a5b0.png)
+<img alt="Screenshot of font-size controls" src="https://user-images.githubusercontent.com/588688/68543022-ae391b80-03ba-11ea-9f50-eb8cd1a3a5b0.png" width="300">
 
 ### Body Font-Size
 
