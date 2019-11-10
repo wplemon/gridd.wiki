@@ -34,7 +34,9 @@ But it is too big for the menu.
 
 I can add CSS to make it smaller:
 
-`.gridd-menu-item-wrapper.has-arrow > button {
+`
+/* --- Adjust the nav drop down arrow. --- */
+.gridd-menu-item-wrapper.has-arrow > button {
   font-size: 0.5em;	
 }`
 
