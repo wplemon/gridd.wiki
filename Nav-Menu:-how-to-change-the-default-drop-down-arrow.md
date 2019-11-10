@@ -1,3 +1,5 @@
+The default arrow is called Countersink and can be found here: http://unicode.org/charts/nameslist/n_2300.html
+
 To change the default drop down arrow from ⌵ to another arrow. 
 
 ![Screen Shot 2019-11-10 at 12 26 40](https://user-images.githubusercontent.com/5323259/68548022-716b2580-03b6-11ea-8727-c323bd58274f.png)
