@@ -15,5 +15,5 @@ add_filter( 'walker_nav_menu_start_el', function( $item_output, $item ) {
     return str_replace( '⌵', '↓', $item_output );
 }, 20, 2 );
 
-The result:
+
 ![Screen Shot 2019-11-10 at 12 26 55](https://user-images.githubusercontent.com/5323259/68548029-8647b900-03b6-11ea-9d02-927098a2c213.png)
