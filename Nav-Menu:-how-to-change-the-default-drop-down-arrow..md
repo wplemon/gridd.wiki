@@ -7,9 +7,9 @@ and
 https://unicode-table.com/en/sets/arrows-symbols/
 
 
-Here I selected(marked) an arrow and copied it. Here is an arrow I copied: ↓	
+I selected(marked) an arrow and copied it. I selected this arrow: ↓	
 
-Here is the code that I need to add to the child theme functions.php file:
+Here is the code that I added to the child theme functions.php file:
 
 add_filter( 'walker_nav_menu_start_el', function( $item_output, $item ) {
     return str_replace( '⌵', '↓', $item_output );
