@@ -11,9 +11,11 @@ I selected(marked) an arrow and copied it. I selected this arrow: ↓
 
 Here is the code that I added to the child theme functions.php file:
 
-`add_filter( 'walker_nav_menu_start_el', function( $item_output, $item ) {`
-    `return str_replace( '⌵', '↓', $item_output );`
-`}, 20, 2 );`
+```php
+add_filter( 'walker_nav_menu_start_el', function( $item_output, $item ) {
+    return str_replace( '⌵', '↓', $item_output );
+}, 20, 2 );
+```
 
 
 ![Screen Shot 2019-11-10 at 12 26 55](https://user-images.githubusercontent.com/5323259/68548029-8647b900-03b6-11ea-9d02-927098a2c213.png)
