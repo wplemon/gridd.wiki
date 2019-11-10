@@ -4,7 +4,7 @@ To access the typography settings for your site, you can go to Customizer ➡️
 
 ## Body & Headers typography
 
-![Screenshot of body & header typography settings](https://user-images.githubusercontent.com/588688/68542911-7ed5df00-03b9-11ea-9c41-68faf459da3b.png)
+<img alt="Screenshot of body & header typography settings" src="https://user-images.githubusercontent.com/588688/68542911-7ed5df00-03b9-11ea-9c41-68faf459da3b.png" width="300">
 
 By default custom font-families are disabled. To enable them you can check the "Custom Body Typography" and "Custom Headers Typography" settings. Once you do, you will have access to all available Google-Fonts.
 
