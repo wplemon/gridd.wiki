@@ -26,3 +26,7 @@ I decided to call it Gridd Child.
  * Requires PHP: 5.6
  * Tags:         accessibility-ready, block-styles, wide-blocks, translation-ready, custom-background, custom-logo, custom-menu, featured-images, threaded-comments
  */`
+
+(I am having a difficult time getting the above CSS to show as code.)
+
+I made this creating a child theme as it just fint it important that a theme has a wiki on about what to add to a child theme of the Gridd theme even though there are a lot of tutorials about this.
