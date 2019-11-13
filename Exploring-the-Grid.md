@@ -39,3 +39,5 @@ Add a value to the Site Maximum Width of 80px. Notice the site becomes boxed.
 Here is the zoomed out result as I am redesining a web site called Kanyini.
 
 ![Screen Shot 2019-11-12 at 21 20 14](https://user-images.githubusercontent.com/5323259/68727399-4f2dff00-0592-11ea-8d96-d374e9f91069.png)
+
+I can now go into the style.css or in the Additional CSS section and create some transparency for the Header and Footer, make the edges rounded. Then look at the Typography to perhaps change the size of the headings as well as fonts.
