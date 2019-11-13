@@ -1,4 +1,4 @@
-I will show how to add a Grid row above the header and below the footer.
+I will show how to add a Grid row above the Header and below the Footer. As well as adding a background image and creating a boxed layout.
 
 In the customizer go to the Main Grid Layout.
 
